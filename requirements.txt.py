@@ -1,0 +1,5 @@
+cat > requirements.txt << 'EOF'
+Flask==2.3.3
+Werkzeug==2.3.7
+requests==2.31.0
+EOF
